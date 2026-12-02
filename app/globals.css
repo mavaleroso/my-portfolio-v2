@@ -1,26 +1,96 @@
 @import "tailwindcss";
 
+/* Editorial Alabaster, Midnight Navy & Sapphire-Indigo Palette */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --bg: #f8f7f4;
+  --subtle: #efeee9;
+  --fg: #0b1120;
+  --muted: #475569;
+  --faint: #64748b;
+  --line: #e2e4ea;
+  --line-strong: #cbd2df;
+  --accent: #254edb;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-bg: var(--bg);
+  --color-subtle: var(--subtle);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-instrument-serif);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--bg);
+  scroll-padding-top: 5.5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgb(37 78 219 / 0.16);
+  color: var(--fg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Subtle architectural dot grid for light surfaces */
+.bg-dot-grid {
+  background-image: radial-gradient(rgb(11 17 32 / 0.095) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Subtle architectural line grid for dark midnight surfaces */
+.bg-obsidian-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Elevated light card surface with crisp hairline shadow */
+.surface-card {
+  background: #ffffff;
+  border: 1px solid #e2e4ea;
+  box-shadow:
+    0 1px 2px rgb(11 17 32 / 0.03),
+    0 10px 28px -16px rgb(11 17 32 / 0.09);
+}
+
+.surface-card-hover {
+  transition:
+    border-color 240ms ease,
+    box-shadow 240ms ease,
+    transform 240ms ease;
+}
+
+.surface-card-hover:hover {
+  border-color: #c7d2fe;
+  box-shadow:
+    0 2px 6px rgb(37 78 219 / 0.05),
+    0 20px 40px -18px rgb(11 17 32 / 0.14);
+}
+
+/* Elements GSAP fades in start hidden so they don't flash before hydration. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal],
+  [data-anim] {
+    visibility: hidden;
+  }
 }
