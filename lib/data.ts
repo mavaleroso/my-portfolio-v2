@@ -51,7 +51,7 @@ export const navLinks = [
 
 export const stats = [
   { value: 7, suffix: "+", label: "Years of experience" },
-  { value: 11, suffix: "+", label: "Projects delivered" },
+  { value: 13, suffix: "+", label: "Projects delivered" },
   { value: 6, suffix: "+", label: "Years at DSWD" },
 ];
 
@@ -177,6 +177,64 @@ const range = (dir: number, n: number) =>
   Array.from({ length: n }, (_, i) => `/work/${dir}/${i + 1}.png`);
 
 export const projects: Project[] = [
+  {
+    name: "INFIMOS v2 — Integrated Financial Monitoring System",
+    category: "React 19 · Laravel 12 · TypeScript",
+    tags: ["React", "Laravel", "TypeScript", "Inertia.js", "Tailwind CSS", "MySQL"],
+    domain: "Government Finance",
+    group: "Systems",
+    featured: true,
+    description:
+      "Unified DSWD Caraga financial management platform for SAA allotment control, QR-routed disbursement vouchers, UACS double-entry accounting, check issuance, and COA-compliant reporting.",
+    cover: "/work/9.png",
+    images: range(9, 7),
+  },
+  {
+    name: "TRANSSITS v2 — Transportation & Support Services",
+    category: "React 19 · Laravel 12 · TypeScript",
+    tags: ["React", "Laravel", "TypeScript", "Inertia.js", "Socket.IO", "MySQL"],
+    domain: "Government Fleet Ops",
+    group: "Systems",
+    featured: true,
+    description:
+      "Next-generation DSWD Caraga fleet and travel operations system covering city-proper and out-of-town requests, trip monitoring, travel calendars, fuel card billing, and purchase order fund balancing.",
+    cover: "/work/11.png",
+    images: range(11, 7),
+  },
+  {
+    name: "SIMS v2 — Supplies Inventory Management System",
+    category: "React · Laravel 11 · TypeScript",
+    tags: ["React", "Laravel", "TypeScript", "Inertia.js", "Tailwind CSS", "MySQL"],
+    domain: "Supply & Logistics",
+    group: "Systems",
+    featured: true,
+    description:
+      "Full-stack supply inventory platform for DSWD Caraga unifying fiscal-year stock monitoring, incoming receipts, RIS/STF/MDRC issuances, inter-office transfers, UACS analytics, and Stock Ledger Card generation.",
+    cover: "/work/10.png",
+    images: range(10, 7),
+  },
+  {
+    name: "GSATS — General Services Assistance Tracking",
+    category: "React 19 · Laravel 12 · TypeScript",
+    tags: ["React", "Laravel", "TypeScript", "Inertia.js", "Radix UI", "MySQL"],
+    domain: "General Services",
+    group: "Systems",
+    description:
+      "Centralized DSWD General Services platform managing the 13-step RFTA lifecycle across maintenance, renovation, and engineering requests with SLA deadline alerts, document attachments, and full audit trails.",
+    cover: "/work/12.png",
+    images: range(12, 6),
+  },
+  {
+    name: "GRIP v2 — Gender Resource Information Pool",
+    category: "Vue 3 · Laravel 11 · Inertia.js",
+    tags: ["Vue", "Laravel", "Inertia.js", "Tailwind CSS", "DomPDF", "MySQL"],
+    domain: "GAD Information System",
+    group: "Systems",
+    description:
+      "Regional Gender and Development platform for DSWD Caraga streamlining GAD planning and budgeting (GPB), accomplishment reporting, GMEF assessment scoring, knowledge products, and role-based access.",
+    cover: "/work/13.png",
+    images: range(13, 6),
+  },
   {
     name: "Accounting Reporting System",
     category: "React · Django",

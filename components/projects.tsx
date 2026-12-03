@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Image from "next/image";
-import { ArrowUpRight, Expand, Images, Sparkles } from "lucide-react";
+import { ArrowUpRight, Expand, Images, Lock, Sparkles } from "lucide-react";
 import { projects, type Project, type ProjectGroup } from "@/lib/data";
 import { Lightbox } from "./lightbox";
 import { SectionHeader } from "./ui";
@@ -165,6 +165,12 @@ function ProjectCard({
                 Live demo <ArrowUpRight className="size-3.5" />
               </a>
             )}
+            {!project.github && !project.link && (
+              <span className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-[#F8F7F4] px-3.5 py-2.5 text-xs font-medium text-slate-500">
+                <Lock className="size-3" />
+                Internal production
+              </span>
+            )}
           </div>
         </div>
       </article>
@@ -225,6 +231,12 @@ function ProjectCard({
                 >
                   Live demo <ArrowUpRight className="size-3.5" />
                 </a>
+              )}
+              {!project.github && !project.link && (
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-400">
+                  <Lock className="size-3" />
+                  Internal production
+                </span>
               )}
             </div>
 
