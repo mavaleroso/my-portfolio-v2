@@ -298,19 +298,6 @@ export const projects: Project[] = [
     portrait: true,
   },
   {
-    name: "Quizmify",
-    category: "Next.js",
-    tags: ["Next.js", "AI Models", "TypeScript"],
-    domain: "AI Web App",
-    group: "Mobile & AI",
-    description:
-      "A quiz app built while learning Next.js, using an AI model to generate questions on any topic.",
-    cover: "/work/5.png",
-    images: range(5, 1),
-    link: "https://marwen-quizmify-test.vercel.app/",
-    github: "https://github.com/mavaleroso/quizmify-test",
-  },
-  {
     name: "Codenect",
     category: "CodeIgniter",
     tags: ["CodeIgniter", "PHP", "EdTech"],
@@ -320,6 +307,18 @@ export const projects: Project[] = [
     cover: "/work/2.png",
     images: range(2, 10),
     github: "https://github.com/mavaleroso/codenect",
+  },
+  {
+    name: "Developer Portfolio v2",
+    category: "Next.js 16 · React 19 · GSAP",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP"],
+    domain: "Personal Web",
+    group: "Web Apps",
+    description:
+      "This redesigned developer portfolio featuring GSAP scroll animations, interactive project filtering, and a full-screen screenshot lightbox.",
+    cover: "/work/14.png",
+    images: range(14, 4),
+    github: "https://github.com/mavaleroso/my-portfolio-v2",
   },
   {
     name: "Developer Portfolio v1",
